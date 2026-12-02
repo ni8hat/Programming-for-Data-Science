@@ -1,7 +1,0 @@
-Model,Train R2,"CV R2 (train, grouped)",Test R2,Test RMSE (log),Test MAE (log),Test MAE (count)
-0. Baseline (before),0.7838,0.7687,0.7742,1.1854,0.8181,1347.3883
-1. + Scaling,0.7838,0.7688,0.7742,1.1854,0.818,1347.385
-2. + Log-transform skewed features,0.7808,0.7633,0.7729,1.1886,0.8401,1383.0559
-3. + Outlier clipping,0.7807,0.7633,0.7733,1.1876,0.8393,1382.4938
-4. + Extra features,0.8337,0.7758,0.7755,1.1818,0.8049,1379.2073
-5. + Tuned alpha (after),0.8306,0.7811,0.7798,1.1705,0.8064,1373.549
