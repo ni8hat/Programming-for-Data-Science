@@ -1,0 +1,7 @@
+,Before (baseline),After (improved),Change
+Train R2,0.7838,0.8306,0.0468
+"CV R2 (train, grouped)",0.7687,0.7811,0.0124
+Test R2,0.7742,0.7798,0.0056
+Test RMSE (log),1.1854,1.1705,-0.0149
+Test MAE (log),0.8181,0.8064,-0.0117
+Test MAE (count),1347.3883,1373.549,26.1607
